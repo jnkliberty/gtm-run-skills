@@ -1,6 +1,6 @@
 ---
 name: gtm-engineer
-description: Use when a client outcome requires several marketing skills composed into one recurring system. Return the routed growth system or channel build and an agent job spec for approval. Never run the campaign; use a leaf skill for a one-off post, email, or audit.
+description: "Compose multiple marketing skills into one recurring client growth system and return an agent job spec for approval. Never runs campaigns; use leaf skills for one-off assets."
 ---
 
 # Marketing Engineer: outcome to agent job spec
@@ -29,6 +29,23 @@ The routing table names leaf skills by role, not by exact package. `linkedin-int
 | A goal contract | `goalify` locks a goal contract for one autonomous run. This produces a job spec for a repeating agent |
 | A workflow build | `workflow-architect` scaffolds the harness. This decides what the harness should do |
 | A single deliverable | `cold-email`, `copywriting`, `seo-page`, whichever leaf matches |
+
+## Before creating files: check the problem
+
+Read the supplied evidence before choosing a system or creating `GROWTH-OS.md`.
+Carry the request's data scope into every routed skill. Existing explicit read authorization still applies.
+When only conversation context is supplied and no private-record read is authorized, keep diagnosis within that context.
+Apply this scope to problem-first evidence searches too; use supplied evidence and list missing records as gaps.
+
+| Evidence in the request | Route first |
+| --- | --- |
+| A proposed build has an unexamined problem, even when the user states the solution as settled | A problem-first check (whatever skill or step tests the problem before the build): establish the problem before a job spec. |
+| Interested replies await a response or an owner | `account-handoff` from the [GTM brain](https://github.com/jnkliberty/gtm-brain): use its supplied-reply branch for an owner and a proposed next action. |
+| Records are stale, duplicated, or unreliable | `data-accuracy-audit` from the GTM brain; use `crm-field-provenance` for conflicting detected and confirmed fields. Propose repairs before more sourcing. |
+
+Locate each named skill in the project or installed catalog before using it. If one is not installed, run the same check inline from the supplied evidence, and name the skill that would normally do it.
+For each matching route, state the evidence and unresolved gaps. When evidence is missing, ask for the missing evidence first.
+Resume system design only when the diagnosis supports it. Keep routed work draft-only; sends, CRM changes, and execution need separate approval.
 
 ## Step 1: Locate the client's Growth OS
 
@@ -139,7 +156,7 @@ Any `no` becomes a line in the spec under a `Blocked on` heading. Do not design 
 
 ## House rules that override the source articles
 
-- **No Clay.** A weaker data stack than a direct-vendor stack. Default data stack: Apollo, LeadMagic, Apify, PredictLeads, BuiltWith, Findymail.
+- **No Clay.** A weaker data stack than a direct-vendor stack. Default data stack: Apollo, Apify, PredictLeads, BuiltWith, Findymail.
 - **Draft, don't send.** Every spec touching an outbound surface, client CRM, or a published page carries a human approval field. Say the gate out loud before drafting: "drafting only, you send."
 - **Never drive a real browser for scraping.** Route any scraping step through a sandboxed or headless browser instead.
 - **Client copy uses that client's own voice skill**, if one exists.

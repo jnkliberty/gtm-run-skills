@@ -61,7 +61,7 @@ Outcome shape: outbound has no reason-to-care this week. Timing is the product.
 | Define the ICP | `outbound-engine` | End-to-end ICP definition, expert panel scoring, sequence copy |
 | Build the list | `prospecting` | Find and qualify prospects across B2B SaaS and local |
 | Resolve names to domains | `company-domain-resolver` | CSV or CRM export to clean domains before enrichment |
-| Enrich, waterfall | `lead-intelligence` | Agent-powered signal scoring, mutual ranking, warm paths. Data stack: Apollo, LeadMagic, Apify, PredictLeads, BuiltWith, Findymail |
+| Enrich, waterfall | `lead-intelligence` | Agent-powered signal scoring, mutual ranking, warm paths. Data stack: Apollo, Apify, PredictLeads, BuiltWith, Findymail |
 | Pull engagers | `linkedin-intelligence` | People who engaged with category content |
 | Score the trigger | `signal-interpreter` | Why-now for this account, this week |
 | Watch named champions | `champion-move-detection` | Champion moved to a new company = new account with a warm path |

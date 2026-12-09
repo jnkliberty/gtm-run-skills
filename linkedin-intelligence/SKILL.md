@@ -1,13 +1,10 @@
 ---
 name: linkedin-intelligence
 description: Data-backed LinkedIn optimization layer for producing high-performing LinkedIn content. Based on 62,130 viral posts analyzed (David Arnoux / viralbrain.ai, January 2026, BREW360 algorithm).
-# Optional Claude Code settings. Other agents ignore model and allowed-tools and use their own model and web search.
-model: sonnet
+# Optional Claude Code setting. Other agents ignore allowed-tools and use their own web search.
 allowed-tools:
   - WebSearch
   - WebFetch
-  - mcp__exa__*
-  - mcp__claude_ai_Exa_Search__*
 ---
 
 # LinkedIn Intelligence
@@ -135,37 +132,13 @@ Use consistent phrases to build trust and recognition over time. Recurring langu
 
 "7 ways to..." and "5 things you need to..." are dead last in hook performance (28 avg engagement, 0% win rate). Overused. Clickbaity. Never use them.
 
-### Generic ending questions
-
-"Thoughts?" / "What do you think?" / "Agree?" — all dead. They read as engagement manipulation under BREW360. Use provocative statements, specific asks, direct challenges, or comment-for-access CTAs instead.
-
-### 3+ hashtags
-
-70% worse performance. The algorithm reads your text directly. Hashtags are redundant at best, spammy at worst.
-
 ### Corporate jargon
 
 The #1 reason for post failure in the dataset. Jargon kills emotional connection.
 
-### Saturday posting
-
-Worst day for any creator analyzed. 301 avg engagement vs. Sunday's 457. Save your best content.
-
-### Short shallow updates
-
-Long-form (1,250+ chars) drives 31% better engagement. Quick updates without depth don't perform.
-
-### Wall of text
-
-No paragraph breaks = scroll past. Always use 14+ short paragraphs with spacing.
-
 ### Deleting underperforming posts early
 
 BREW360 can resurface posts days later if engagement continues. Don't delete in the first hour. Give it time.
-
-### Direct product pitches
-
-Never lead with the product. Lead with value, story, or insight. Product comes naturally after.
 
 ---
 
